@@ -1,5 +1,4 @@
 import re
-from functools import reduce
 
 def part_1() -> int:
     f = open("./day5/input.txt", "r")
@@ -45,5 +44,5 @@ def part_2() -> int:
     return answer
 
 if __name__ == "__main__":
-    #print("PART 1:",part_1())
+    print("PART 1:",part_1())
     print("PART 2:",part_2())
