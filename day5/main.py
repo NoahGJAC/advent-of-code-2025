@@ -37,7 +37,7 @@ def part_2() -> int:
     for start, end in valid_id_ranges:
         if current_number < start:
             answer += end - start
-        elif end - current_number > 0:
+        elif current_number < end:
             answer += end - current_number
         current_number = max(current_number, end)
 
